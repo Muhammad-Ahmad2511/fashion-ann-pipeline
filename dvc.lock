@@ -5,8 +5,8 @@ stages:
     deps:
     - path: src/prepare.py
       hash: md5
-      md5: ea6a0287cefd47c0868f6004e9db9fe5
-      size: 832
+      md5: e091426e31914d476ef2858a795c7904
+      size: 705
     outs:
     - path: data/raw
       hash: md5
@@ -23,8 +23,8 @@ stages:
       nfiles: 4
     - path: src/preprocess.py
       hash: md5
-      md5: 361b315a8584aa6c2f0293455d19f51c
-      size: 1937
+      md5: 595f53ebaf52fac901dba7f2a6054049
+      size: 1774
     params:
       params.yaml:
         preprocess.seed: 42
@@ -45,8 +45,8 @@ stages:
       nfiles: 6
     - path: src/train.py
       hash: md5
-      md5: 0da7e641211a02672a0769d506c7b7b0
-      size: 1821
+      md5: 0c3f643a877ca8301a31072458a0682a
+      size: 1639
     params:
       params.yaml:
         train.batch_size: 32
@@ -57,11 +57,11 @@ stages:
     outs:
     - path: models/history.csv
       hash: md5
-      md5: 0d4568a0276a35a5916b6454d0a8a0ac
-      size: 806
+      md5: 4848212b7a43da5574dbcf3f667d759f
+      size: 820
     - path: models/model.h5
       hash: md5
-      md5: 14c9588c1bbd6e77f69e75ae6207a324
+      md5: 4a277310d10958a298abf2a9a5dbc288
       size: 2466904
   evaluate:
     cmd: python src/evaluate.py
@@ -73,18 +73,18 @@ stages:
       nfiles: 6
     - path: models/model.h5
       hash: md5
-      md5: 14c9588c1bbd6e77f69e75ae6207a324
+      md5: 4a277310d10958a298abf2a9a5dbc288
       size: 2466904
     - path: src/evaluate.py
       hash: md5
-      md5: c432b94b88d68c289efc7e12461153b7
-      size: 1785
+      md5: 1b97b50e0284b00562570d2c0701e0cf
+      size: 1598
     outs:
     - path: metrics.json
       hash: md5
-      md5: 6267c1de850a6674c63bc9f8d5b8e200
+      md5: 00ca74446199942d2e8583c81c49d61e
       size: 80
     - path: models/confusion_matrix.png
       hash: md5
-      md5: 8056d960c31412e316f7314e04ae705e
-      size: 63415
+      md5: 777cd78cc69277f4ae6432e00e22a737
+      size: 63653
